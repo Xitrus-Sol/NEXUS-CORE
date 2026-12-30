@@ -1,4 +1,4 @@
 import { defineConfig } from "vitest/config";
 
 // Separate from vite.config.ts so tests do not start the Workers runtime.
-export default defineConfig({ test: { include: ["worker/**/*.test.ts"] } });
+export default defineConfig({ test: { include: ["worker/**/*.test.ts", "src/**/*.test.ts"] } });
