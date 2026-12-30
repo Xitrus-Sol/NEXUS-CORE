@@ -1,0 +1,64 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.7;
+  color: #eef2ea;
+  background: #11161a;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: calc(2rem + env(safe-area-inset-top)) calc(1.25rem + env(safe-area-inset-right))
+    calc(2rem + env(safe-area-inset-bottom)) calc(1.25rem + env(safe-area-inset-left));
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.0625rem;
+}
+
+p {
+  margin: 0.25rem 0;
+}
+
+section {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #39434a;
+}
+
+.connection {
+  margin-top: 1.5rem;
+  color: #c3ccd1;
+}
+
+.connection.ok {
+  color: #b8c98a;
+}
+
+.connection.error,
+.connection.offline {
+  color: #f0b27a;
+}
+
+button {
+  min-height: 2.75rem;
+  margin-top: 0.5rem;
+  padding: 0 1.25rem;
+  border: 0;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  color: #11161a;
+  background: #b8c98a;
+}
